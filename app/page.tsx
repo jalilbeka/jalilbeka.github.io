@@ -1,69 +1,107 @@
-import Image from "next/image";
+import Elias from '@/components/ui/elias-author-hero'
+import type { EliasProps } from '@/components/ui/elias-author-hero'
+
+const PORTFOLIO_PROPS: EliasProps = {
+  brand: { name: 'JALIL', href: '#top' },
+  navLinks: {
+    left: [
+      { label: 'Projects', href: 'https://github.com/jalilbeka?tab=repositories' },
+      { label: 'DSS App', href: 'https://github.com/jalilbeka/TP-FINAL-DSS1' },
+    ],
+    right: [
+      { label: 'Live Lab', href: 'https://web-test-ebon-mu.vercel.app' },
+      { label: 'About', href: '#top', active: true },
+    ],
+  },
+  navCta: { label: 'Contact', href: 'mailto:bekajelou@gmail.com' },
+  navStatus: { label: 'Building', detail: 'Guelma, Algeria' },
+  name: { first: 'Jalil', last: 'Bekakria' },
+  intro: {
+    roles: ['CS Student', 'Full-Stack', 'AI & Backend'],
+    headline: ['Building clean systems', 'and web apps.'],
+    description:
+      'Software Engineering student at 8 May 1945 University in Guelma, crafting full-stack apps, backend APIs, and AI tools.',
+  },
+  portrait: {
+    src: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/portrait.png`,
+    alt: 'Portrait of Abdeldjalil Bekakria',
+    width: 596,
+    height: 682,
+  },
+  bookCard: {
+    href: 'https://github.com/jalilbeka?tab=repositories',
+    open: 'Open',
+    close: 'Close and show the next project',
+    folio: '01',
+  },
+  books: [
+    {
+      label: 'Featured Project',
+      title: 'DSS University',
+      coverLines: ['DSS', 'Univer-', 'sity'],
+      topics: ['PHP', 'MySQL', 'WSM'],
+      art: 'sunrise',
+      colors: { cover: '#f8dccb', type: '#171412', spine: '#ff4829' },
+      chapter: 'TP-FINAL-DSS1',
+      chapterTitle: 'Decision Support',
+      text: 'Multi-criteria academic orientation platform built with Weighted Sum Model (WSM), Chart.js, and Gemini AI.',
+    },
+    {
+      label: 'Live on Vercel',
+      title: 'Web Test',
+      coverLines: ['Web', 'Test', 'Lab'],
+      topics: ['React', 'Node.js'],
+      art: 'lamp',
+      colors: { cover: '#d3e3d2', type: '#171412', spine: '#52796f' },
+      chapter: 'Full-Stack Lab',
+      chapterTitle: 'Client & Server',
+      text: 'Client-server web experiments featuring production deployment configs, CORS setup, and email integration.',
+    },
+    {
+      label: 'Core Focus',
+      title: 'AI & Backend',
+      coverLines: ['AI &', 'Backend', 'Systems'],
+      topics: ['Python', 'Next.js'],
+      art: 'path',
+      colors: { cover: '#e2daf0', type: '#171412', spine: '#6d597a' },
+      chapter: '8 May 1945 Univ.',
+      chapterTitle: 'Software Eng.',
+      text: 'Exploring full-stack TypeScript architecture, REST APIs, relational data, and AI-assisted development.',
+    },
+    {
+      label: 'Tech Stack',
+      title: 'Languages & Tools',
+      coverLines: ['C · Java', 'JS · PHP', 'Python'],
+      topics: ['Git', 'Figma', 'Vercel'],
+      art: 'days',
+      colors: { cover: '#d3e6f1', type: '#171412', spine: '#457b9d' },
+      chapter: '3rd Year ISIL',
+      chapterTitle: 'Always Building',
+      text: 'From C, Java, and PHP foundations to modern React, Tailwind CSS, and Next.js interfaces.',
+    },
+  ],
+  letter: {
+    eyebrow: 'Note to tomorrow',
+    greeting: 'Hey future me,',
+    stamp: 'In works',
+    postmark: 'Guelma',
+    seal: 'JB',
+    sealing: 'Archiving for',
+    counter: 'Note',
+    messages: [
+      'Always something in the works — ship small experiments, learn fast, and refine the craft.',
+      'Keep every backend transparent, structured, and easy to reason about from schema to API.',
+      'Combine solid software engineering fundamentals with modern AI workflows without losing clarity.',
+      'From 8 May 1945 University to production deployments — build tools that solve real problems.',
+    ],
+  },
+  socialLinks: [
+    { label: 'GitHub', href: 'https://github.com/jalilbeka' },
+    { label: 'DSS Repo', href: 'https://github.com/jalilbeka/TP-FINAL-DSS1' },
+    { label: 'Email', href: 'mailto:bekajelou@gmail.com' },
+  ],
+}
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+  return <Elias {...PORTFOLIO_PROPS} />
 }
