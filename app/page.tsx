@@ -20,7 +20,7 @@ const PORTFOLIO_PROPS: EliasProps = {
     roles: ['CS Student', 'Full-Stack', 'AI & Backend'],
     headline: ['Building clean systems', 'and web apps.'],
     description:
-      'Software Engineering student at 8 May 1945 University in Guelma, crafting full-stack apps, backend APIs, and AI tools.',
+      'Software Engineering student at 8 May 1945 University in Guelma. Building web apps, backends, and AI tools.',
   },
   portrait: {
     src: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/portrait.png`,
@@ -55,7 +55,7 @@ const PORTFOLIO_PROPS: EliasProps = {
       colors: { cover: '#d3e3d2', type: '#171412', spine: '#52796f' },
       chapter: 'Full-Stack Lab',
       chapterTitle: 'Client & Server',
-      text: 'Client-server web experiments featuring production deployment configs, CORS setup, and email integration.',
+      text: 'Full-stack client and server experiments deployed on Vercel.',
     },
     {
       label: 'Core Focus',
@@ -66,7 +66,7 @@ const PORTFOLIO_PROPS: EliasProps = {
       colors: { cover: '#e2daf0', type: '#171412', spine: '#6d597a' },
       chapter: '8 May 1945 Univ.',
       chapterTitle: 'Software Eng.',
-      text: 'Exploring full-stack TypeScript architecture, REST APIs, relational data, and AI-assisted development.',
+      text: 'Building backend APIs, databases, and AI-powered tools with Python, Node.js, and Next.js.',
     },
     {
       label: 'Tech Stack',
@@ -89,10 +89,10 @@ const PORTFOLIO_PROPS: EliasProps = {
     sealing: 'Archiving for',
     counter: 'Note',
     messages: [
-      'Always something in the works — ship small experiments, learn fast, and refine the craft.',
-      'Keep every backend transparent, structured, and easy to reason about from schema to API.',
-      'Combine solid software engineering fundamentals with modern AI workflows without losing clarity.',
-      'From 8 May 1945 University to production deployments — build tools that solve real problems.',
+      'Always something in the works. Keep shipping, breaking things, and learning fast.',
+      'Build backends you can actually read six months later.',
+      'Use AI tools to move faster, not to skip understanding how the code works.',
+      'From 3rd year ISIL at 8 May 1945 University to whatever comes next.',
     ],
   },
   socialLinks: [
